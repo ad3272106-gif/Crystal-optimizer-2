@@ -28,3 +28,14 @@ public class ExampleMod implements ModInitializer {
 		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}
 }
+package com.crystaloptimizer;
+
+import net.fabricmc.api.ClientModInitializer;
+
+public class CrystalOptimizer implements ClientModInitializer {
+
+    @Override
+    public void onInitializeClient() {
+        System.out.println("Crystal Optimizer Loaded!");
+    }
+}
